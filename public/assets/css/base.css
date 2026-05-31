@@ -1,0 +1,60 @@
+:root {
+  /* ==========================================================================
+     COLORES OFICIALES DE FACEBOOK (Modo Claro)
+     ========================================================================== */
+  --fb-blue: #1877F2;          /* Azul principal (botones, links principales) */
+  --fb-blue-hover: #166FE5;    /* Azul al pasar el cursor */
+  --fb-green: #31A24C;         /* Estado activo / conectado */
+  --fb-red: #E41E3F;           /* Notificaciones y alertas */
+  
+  /* Fondos y Superficies */
+  --fb-bg-main: #F0F2F5;       /* Fondo general de la aplicación */
+  --fb-bg-card: #FFFFFF;       /* Fondo de publicaciones, menús y cajas */
+  --fb-bg-hover: rgba(0, 0, 0, 0.05); /* Capa gris para efectos hover */
+  
+  /* Bordes y Divisores */
+  --fb-border: #CED0D4;        /* Líneas divisorias y bordes de inputs */
+
+  /* Tipografía */
+  --fb-text-primary: #050505;  /* Texto principal (títulos, nombres) */
+  --fb-text-secondary: #65676B;/* Texto secundario (fechas, subtítulos) */
+  --fb-text-muted: #8A8D91;    /* Texto de menor relevancia o placeholders */
+  --fb-text-white: #FFFFFF;    /* Texto sobre fondos oscuros o azules */
+
+
+  /* ==========================================================================
+     ESCALA DE ESPACIADO (Sizing Scale)
+     Utilízala de forma indistinta para padding, margin y gap.
+     ========================================================================== */
+  --fb-space-xs: 4px;
+  --fb-space-sm: 8px;
+  --fb-space-md: 12px;
+  --fb-space-lg: 16px;         /* El estándar para paddings de tarjetas */
+  --fb-space-xl: 20px;
+  --fb-space-xxl: 24px;
+  --fb-space-3xl: 32px;
+
+
+  /* ==========================================================================
+     VARIABLES SEMÁNTICAS (Buenas prácticas de alias)
+     Esto te ayuda a que tu código sea aún más legible.
+     ========================================================================== */
+  /* Padding */
+  --fb-padding-card: var(--fb-space-lg);
+  --fb-padding-input: var(--fb-space-md);
+  --fb-padding-btn: var(--fb-space-sm) var(--fb-space-xl);
+
+  /* Margin */
+  --fb-margin-post: var(--fb-space-lg);
+
+  /* Gap */
+  --fb-gap-feed: var(--fb-space-lg);       /* Separación entre publicaciones */
+  --fb-gap-nav-items: var(--fb-space-xs);  /* Separación corta entre iconos */
+  --fb-gap-header: var(--fb-space-md);     /* Separación elementos del header */
+}
+
+html {
+   box-sizing: border-box;
+   font-family: 'Facebook Sans';
+   font-weight: 400;
+ }
